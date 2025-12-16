@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pass Driving Test NZ | Practice Routes & Tips for Restricted and Full Licence</title>
+  <meta name="description" content="Preview practice driving test routes and get exam-focused tips for the NZ Restricted and Full licence tests. Download Pass Driving Test to practise with confidence." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: #ffffff;
+      --bg-soft: #F6F8FB;
+      --bg-dark: #0B1220;
+
+      --text: #1F2A37;
+      --muted: #5B6B7A;
+      --border: rgba(31, 42, 55, 0.12);
+
+      --primary: #2563EB;
+      --primary-2: #3B82F6;
+      --accent: #00A96B;
+
+      --shadow-sm: 0 6px 18px rgba(0,0,0,0.08);
+      --shadow-md: 0 14px 40px rgba(0,0,0,0.14);
+
+      --radius: 16px;
+      --radius-lg: 22px;
+
+      --container: 1120px;
+      --pad: 1.25rem;
+    }
+
+    *{ box-sizing:border-box; margin:0; padding:0; }
+    body{
+      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+      scroll-behavior: smooth;
+    }
+    a{ color: inherit; text-decoration: none; }
+    img{ max-width: 100%; display:block; }
+
+    .container{
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 var(--pad);
+    }
+
+    /* Top Nav */
+    .nav{
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(10px);
+      background: rgba(255,255,255,0.75);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner{
+      display:flex;
+      align-items:center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.85rem var(--pad);
+      max-width: var(--container);
+      margin: 0 auto;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap: 0.8rem;
+      min-width: 200px;
+    }
+    .brand img{
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+    .brand .name{
+      display:flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+    .brand .name strong{
+      font-size: 0.98rem;
+      letter-spacing: 0.02em;
+    }
+    .brand .name span{
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .nav-links{
+      display:flex;
+      align-items:center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    .nav-links a{
+      font-size: 0.92rem;
+      color: var(--muted);
+      padding: 0.35rem 0.55rem;
+      border-radius: 10px;
+    }
+    .nav-links a:hover{
+      color: var(--text);
+      background: rgba(37, 99, 235, 0.08);
+    }
+
+    /* Buttons */
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap: 0.6rem;
+      padding: 0.95rem 1.25rem;
+      border-radius: 14px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      transition: transform .15s ease, box-shadow .15s ease, background .15s ease, border-color .15s ease;
+      cursor:pointer;
+      user-select:none;
+      white-space: nowrap;
+    }
+    .btn-primary{
+      background: linear-gradient(90deg, var(--primary), var(--primary-2));
+      color: #fff;
+      box-shadow: 0 12px 30px rgba(37,99,235,0.28);
+    }
+    .btn-primary:hover{ transform: translateY(-1px); box-shadow: 0 16px 42px rgba(37,99,235,0.34); }
+    .btn-ghost{
+      background: transparent;
+      border-color: rgba(37,99,235,0.25);
+      color: var(--primary);
+    }
+    .btn-ghost:hover{ background: rgba(37,99,235,0.08); transform: translateY(-1px); }
+
+    /* Sections */
+    section{ padding: 4rem 0; }
+    .section-soft{ background: var(--bg-soft); }
+    .section-dark{
+      background: radial-gradient(1200px 500px at 15% 0%, rgba(59,130,246,0.25), transparent 60%),
+                  radial-gradient(900px 500px at 90% 20%, rgba(0,169,107,0.20), transparent 55%),
+                  var(--bg-dark);
+      color: rgba(255,255,255,0.92);
+    }
+
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.7rem;
+      border: 1px solid rgba(37,99,235,0.20);
+      background: rgba(37,99,235,0.08);
+      color: var(--primary);
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.02em;
+    }
+
+    h1,h2,h3{ line-height: 1.15; }
+    h2{ font-size: clamp(1.6rem, 2.2vw, 2.1rem); margin-bottom: 1rem; }
+    h3{ font-size: 1.15rem; margin-bottom: 0.5rem; }
+    p{ color: var(--muted); }
+    .section-dark p{ color: rgba(255,255,255,0.78); }
+
+    /* HERO */
+    .hero{
+      padding: 3.2rem 0 3.6rem;
+      background:
+        radial-gradient(900px 400px at 10% 0%, rgba(37,99,235,0.18), transparent 60%),
+        radial-gradient(900px 500px at 92% 10%, rgba(0,169,107,0.14), transparent 55%),
+        var(--bg-soft);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2rem;
+      align-items: center;
+    }
+    .hero h1{
+      font-size: clamp(2.2rem, 4vw, 3.35rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 0.8rem 0 1rem;
+      color: var(--text);
+    }
+    .hero h1 .grad{
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero .sub{
+      font-size: 1.08rem;
+      max-width: 40rem;
+      margin-bottom: 1.5rem;
+    }
+    .hero-cta{
+      display:flex;
+      align-items:center;
+      gap: 0.9rem;
+      flex-wrap: wrap;
+      margin-top: 0.2rem;
+    }
+    .hero-zh{
+      margin-top: 1.1rem;
+      font-weight: 800;
+      color: var(--text);
+      opacity: 0.92;
+    }
+
+    /* Right card */
+    .hero-card{
+      background: rgba(255,255,255,0.85);
+      border: 1px solid rgba(31,42,55,0.10);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      padding: 1.1rem;
+      overflow:hidden;
+    }
+    .hero-card-top{
+      display:flex;
+      align-items:center;
+      gap: 0.85rem;
+      margin-bottom: 0.8rem;
+    }
+    .hero-card-top img{
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .rating{
+      display:flex;
+      align-items:center;
+      gap: 0.55rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .stars{
+      display:inline-flex;
+      gap: 2px;
+      transform: translateY(-0.5px);
+    }
+    .stars svg{ width: 16px; height: 16px; fill: #F7B731; }
+    .quote{
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin: 0.65rem 0 0.9rem;
+      line-height: 1.45;
+    }
+    .mini-shot{
+      border-radius: 18px;
+      overflow:hidden;
+      border: 1px solid rgba(31,42,55,0.10);
+      background: #fff;
+    }
+
+    /* Feature cards */
+    .grid-3{
+      display:grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 1.25rem;
+      margin-top: 1.4rem;
+    }
+    .card{
+      background:#fff;
+      border: 1px solid rgba(31,42,55,0.10);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.15rem;
+      box-shadow: var(--shadow-sm);
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .card:hover{ transform: translateY(-3px); box-shadow: 0 14px 34px rgba(0,0,0,0.10); }
+    .card p{ margin-top: 0.2rem; }
+    .list{
+      list-style: none;
+      margin-top: 0.8rem;
+      color: var(--muted);
+    }
+    .list li{
+      position: relative;
+      padding-left: 1.25rem;
+      margin: 0.35rem 0;
+    }
+    .list li:before{
+      content: "✓";
+      position:absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 900;
+    }
+
+    /* Screenshots gallery */
+    .gallery-head{
+      text-align:center;
+      margin-bottom: 1.4rem;
+    }
+    .gallery-head h2{ color: rgba(255,255,255,0.95); }
+    .gallery-head p{ max-width: 52rem; margin: 0 auto; }
+    .shots{
+      display:grid;
+      grid-template-columns: repeat(4, minmax(0,1fr));
+      gap: 1.1rem;
+      margin-top: 1.8rem;
+    }
+    .shot{
+      border-radius: 18px;
+      overflow:hidden;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.06);
+      box-shadow: 0 18px 45px rgba(0,0,0,0.26);
+    }
+    .shot figcaption{
+      padding: 0.85rem 0.95rem;
+      font-size: 0.95rem;
+      color: rgba(255,255,255,0.84);
+    }
+
+    /* How it works */
+    .steps{
+      display:grid;
+      grid-template-columns: repeat(4, minmax(0,1fr));
+      gap: 1.1rem;
+      margin-top: 1.6rem;
+    }
+    .step{
+      background:#fff;
+      border: 1px solid rgba(31,42,55,0.10);
+      border-radius: var(--radius);
+      padding: 1.1rem 1.05rem;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+    }
+    .pill{
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      background: rgba(0,169,107,0.14);
+      border: 1px solid rgba(0,169,107,0.24);
+      color: #0B6B4A;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight: 900;
+      margin-bottom: 0.7rem;
+    }
+
+    /* Preview note */
+    .note{
+      max-width: 760px;
+      margin: 0 auto;
+      text-align:center;
+      background:#fff;
+      border: 1px solid rgba(31,42,55,0.10);
+      border-radius: var(--radius);
+      padding: 1.3rem 1.2rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Why us list */
+    .why{
+      max-width: 820px;
+      margin: 0 auto;
+      display:grid;
+      gap: 0.85rem;
+      margin-top: 1.2rem;
+    }
+    .why .item{
+      background:#fff;
+      border: 1px solid rgba(31,42,55,0.10);
+      border-radius: var(--radius);
+      padding: 0.95rem 1rem;
+      box-shadow: var(--shadow-sm);
+      font-weight: 700;
+      color: var(--text);
+    }
+    .why .item span{
+      display:block;
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 0.25rem;
+    }
+
+    /* Final CTA */
+    .cta{
+      background: linear-gradient(120deg, rgba(37,99,235,0.96), rgba(59,130,246,0.92));
+      color: #fff;
+      text-align:center;
+      padding: 3.5rem 0;
+    }
+    .cta h2{ color:#fff; margin-bottom: 0.8rem; }
+    .cta p{ color: rgba(255,255,255,0.88); max-width: 46rem; margin: 0 auto 1.6rem; font-size: 1.05rem; }
+    .cta .hero-zh{ color:#fff; }
+
+    /* Footer / Disclaimer */
+    footer{
+      background: #0B1220;
+      color: rgba(255,255,255,0.88);
+      padding: 1.7rem 0;
+      border-top: 1px solid rgba(255,255,255,0.10);
+      text-align:center;
+      font-size: 0.9rem;
+    }
+    footer p{ color: rgba(255,255,255,0.78); margin-top: 0.6rem; }
+
+    /* Responsive */
+    @media (max-width: 980px){
+      .hero-grid{ grid-template-columns: 1fr; }
+      .hero-card{ max-width: 520px; }
+      .grid-3{ grid-template-columns: 1fr; }
+      .steps{ grid-template-columns: 1fr; }
+      .shots{ grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .nav-links{ display:none; }
+    }
+    @media (max-width: 520px){
+      section{ padding: 3.2rem 0; }
+      .shots{ grid-template-columns: 1fr; }
+      .btn{ width: 100%; }
+      .hero-cta{ width: 100%; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Pass Driving Test home">
+        <img src="assets/app_icon.png" alt="Pass Driving Test app icon" />
+        <div class="name">
+          <strong>Pass Driving Test</strong>
+          <span>NZ practice routes</span>
+        </div>
+      </a>
+
+      <div class="nav-links" aria-label="Page navigation">
+        <a href="#features">Features</a>
+        <a href="#screenshots">Preview</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#why-us">Why us</a>
+        <a href="#disclaimer">Disclaimer</a>
+      </div>
+
+      <a href="https://apps.apple.com/cn/app/pass-driving-test/id6751394175" class="btn btn-primary" aria-label="Download on the App Store">
+        Download on the App Store
+      </a>
+    </div>
+  </div>
+
+  <div id="top"></div>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">For Restricted and Full licence practice</div>
+          <h1>
+            Practice NZ driving test routes<br />
+            <span class="grad">with confidence</span>
+          </h1>
+          <p class="sub">
+            Real practice routes, local test centre insights, and exam-focused tips designed for New Zealand road rules.
+            Practise smarter, feel calmer, and show up ready on test day.
+          </p>
+
+          <div class="hero-cta">
+            <a href="https://apps.apple.com/cn/app/pass-driving-test/id6751394175" class="btn btn-primary" aria-label="Download on the App Store">
+              Download on the App Store
+            </a>
+            <a href="#screenshots" class="btn btn-ghost">See the app preview</a>
+          </div>
+
+          <div class="hero-zh" lang="zh-Hans">The best driving test assistant to help you pass with confidence</div>
+        </div>
+
+        <aside class="hero-card" aria-label="App rating and preview card">
+          <div class="hero-card-top">
+            <img src="assets/app_icon.png" alt="App icon" />
+            <div>
+              <div style="font-weight:800; font-size:1.05rem;">Pass Driving Test</div>
+              <div class="rating">
+                <span class="stars" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 17.3l-6.18 3.25 1.18-6.9L1 8.99l6.91-1L12 1.75l3.09 6.24 6.91 1-5 4.66 1.18 6.9z"/></svg>
+                  <svg viewBox="0 0 24 24"><path d="M12 17.3l-6.18 3.25 1.18-6.9L1 8.99l6.91-1L12 1.75l3.09 6.24 6.91 1-5 4.66 1.18 6.9z"/></svg>
+                  <svg viewBox="0 0 24 24"><path d="M12 17.3l-6.18 3.25 1.18-6.9L1 8.99l6.91-1L12 1.75l3.09 6.24 6.91 1-5 4.66 1.18 6.9z"/></svg>
+                  <svg viewBox="0 0 24 24"><path d="M12 17.3l-6.18 3.25 1.18-6.9L1 8.99l6.91-1L12 1.75l3.09 6.24 6.91 1-5 4.66 1.18 6.9z"/></svg>
+                  <svg viewBox="0 0 24 24"><path d="M12 17.3l-6.18 3.25 1.18-6.9L1 8.99l6.91-1L12 1.75l3.09 6.24 6.91 1-5 4.66 1.18 6.9z"/></svg>
+                </span>
+                <span>5.0</span>
+                <span style="color: var(--muted); font-weight:700;">Trusted by learners</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="quote">
+            Helped me stop guessing where the test might go. The local tips made me much calmer before the exam.
+          </div>
+
+          <div class="mini-shot">
+            <img src="assets/screen_exam_route.jpeg" alt="App screenshot preview" loading="lazy" />
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="section-soft">
+    <div class="container">
+      <h2>What you get inside the app</h2>
+      <p style="text-align:center; max-width: 52rem; margin: 0 auto;">
+        Practise routes around real test centre areas, learn the examiner focus points, and build confidence with clear guidance.
+      </p>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>Map-based practice routes</h3>
+          <p>Familiarise yourself with the roads and potential testing areas near your test centre before exam day.</p>
+          <ul class="list">
+            <li>Routes based on real test centre vicinities across NZ</li>
+            <li>Practice for Restricted and Full licence levels</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>NZ road rule guidance</h3>
+          <p>Step-by-step guidance covering the essential focus areas examiners look for in New Zealand.</p>
+          <ul class="list">
+            <li>Speed limits and observation habits</li>
+            <li>Lane positioning and safe lane changes</li>
+            <li>Roundabouts and tricky intersections</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Exam tips and common fails</h3>
+          <p>Learn what causes instant failures and avoid the mistakes that catch people out on test day.</p>
+          <ul class="list">
+            <li>Give way and right of way rules explained</li>
+            <li>Common reasons people fail practical tests</li>
+            <li>Local tips unique to specific test centres</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots" class="section-dark">
+    <div class="container">
+      <div class="gallery-head">
+        <h2>See the app in action</h2>
+        <p>Explore nearby test centres, read local tips, and practise routes on an interactive map.</p>
+      </div>
+
+      <div class="shots">
+        <figure class="shot">
+          <img src="assets/screen_nearby_centres.jpeg" alt="Nearby test centres map" loading="lazy" />
+          <figcaption>Find nearby test centres on the map</figcaption>
+        </figure>
+
+        <figure class="shot">
+          <img src="assets/screen_centre_info.jpeg" alt="Test centre information and peak hours" loading="lazy" />
+          <figcaption>Test centre guides with peak and off-peak insights</figcaption>
+        </figure>
+
+        <figure class="shot">
+          <img src="assets/screen_exam_route.jpeg" alt="Exam route preview" loading="lazy" />
+          <figcaption>Route preview with one tap practice start</figcaption>
+        </figure>
+
+        <figure class="shot">
+          <img src="assets/screen_navigation.jpeg" alt="Navigation style guidance" loading="lazy" />
+          <figcaption>Clear, real time route guidance</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works">
+    <div class="container">
+      <h2>Prepare for your test in four simple steps</h2>
+      <p style="text-align:center; max-width: 52rem; margin: 0 auto;">
+        A straightforward flow that helps you practise with purpose, not panic.
+      </p>
+
+      <div class="steps">
+        <div class="step">
+          <div class="pill">1</div>
+          <h3>Choose your location</h3>
+          <p>Select your test centre and pick Restricted or Full licence practice.</p>
+        </div>
+
+        <div class="step">
+          <div class="pill">2</div>
+          <h3>Preview practice routes</h3>
+          <p>See route paths, distance, and estimated time on an interactive map.</p>
+        </div>
+
+        <div class="step">
+          <div class="pill">3</div>
+          <h3>Learn the focus points</h3>
+          <p>Spot speed changes, tricky roundabouts, and examiner watch-outs.</p>
+        </div>
+
+        <div class="step">
+          <div class="pill">4</div>
+          <h3>Practise with confidence</h3>
+          <p>Drive the routes with your supervisor or instructor and show up ready.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-soft" id="preview">
+    <div class="container">
+      <h2>Route preview note</h2>
+      <div class="note">
+        This website shows route previews and examples only. For full route guidance and all available routes, please download the Pass Driving Test mobile app using the button below.
+        <div style="margin-top: 1rem;">
+          <a href="https://apps.apple.com/cn/app/pass-driving-test/id6751394175" class="btn btn-primary" aria-label="Download on the App Store">
+            Download on the App Store
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why-us">
+    <div class="container">
+      <h2>Why choose Pass Driving Test</h2>
+
+      <div class="why">
+        <div class="item">
+          Focused on NZ road rules
+          <span>Built for the New Zealand practical test, not generic driving tips.</span>
+        </div>
+        <div class="item">
+          Coaching insights
+          <span>Based on real learner experiences and practical instructor knowledge.</span>
+        </div>
+        <div class="item">
+          Reduce test anxiety
+          <span>Familiarity with the area helps you feel calm and confident on test day.</span>
+        </div>
+        <div class="item">
+          Save money
+          <span>Practise the right things and reduce unnecessary lessons.</span>
+        </div>
+        <div class="item">
+          Friendly for new migrants
+          <span>Get used to local driving habits and test expectations faster.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="cta-final">
+    <div class="container">
+      <h2>Ready to pass your NZ driving test</h2>
+      <p>Stop guessing what might happen on the route. Practise with clarity, and walk into your test feeling prepared.</p>
+      <a href="https://apps.apple.com/cn/app/pass-driving-test/id6751394175" class="btn btn-primary" aria-label="Download on the App Store">
+        Download on the App Store
+      </a>
+      <div class="hero-zh" lang="zh-Hans">The best driving test assistant to help you pass with confidence</div>
+    </div>
+  </section>
+
+  <footer id="disclaimer">
+    <div class="container">
+      <div style="font-weight:800; margin-bottom: 0.4rem;">Legal and compliance notice</div>
+      <p>
+        Pass Driving Test is not affiliated with NZTA, VTNZ, or AA.
+        Practice routes are not official test routes and may vary from the actual path taken by an examiner.
+        Routes are provided for practice and familiarisation purposes only. Please always follow official road signage and rules.
+      </p>
+      <p>&copy; 2025 Pass Driving Test. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
